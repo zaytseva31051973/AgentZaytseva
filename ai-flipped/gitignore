@@ -1,0 +1,20 @@
+# Ключи и секреты — никогда в репозиторий
+.env
+.env.*
+*.key
+key.json
+*_API_KEY*
+
+# Реальные работы студентов и отчёты по группам — не публикуем
+submissions/*
+!submissions/студент_A.md
+!submissions/студент_B.md
+!submissions/студент_C.md
+reports/*
+!reports/.gitkeep
+
+# Служебное
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
